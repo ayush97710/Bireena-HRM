@@ -10,7 +10,7 @@ const Layout = () => {
 
   useAnimations({ enableParallax: isHomePage });
   useCursorEffects({ enabled: isHomePage });
-  
+
   return (
     <>
       <Header />
